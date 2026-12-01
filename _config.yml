@@ -19,7 +19,7 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Apuntes de IAW
-author: Percy Guitens
+author: Percy Guitens hevia
 email: pguitensh01@educantabria.es
 description: >- # this means to ignore newlines until "baseurl:"
   Blog de prácticas del módulo Implantación de Aplicaciones Web:
@@ -29,8 +29,8 @@ timezone: Europe/Madrid
 
 
 
-baseurl: "/myblog" # the subpath of your site, e.g. /blog
-url: "https://percygh8.github.io/myblog/" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/Actividad21-1A" # the subpath of your site, e.g. /blog
+url: "https://percygh8.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 
 
 
